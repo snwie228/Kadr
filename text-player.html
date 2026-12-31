@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Kadr</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="styles/typing.css">
+</head>
+<body class="panel">
+<div id="bg"></div>
+<div id="info"></div>
+<main><div id="line"></div></main>
+<div id="card"><img id="cover" alt=""><div><b id="title"></b><span id="artist"></span></div></div>
+<div id="nav">
+  <button id="prev" aria-label="Предыдущий трек"><svg viewBox="0 0 24 24"><path d="M19 5 5 12l14 7z"/></svg></button>
+  <button id="toggle" aria-label="Пауза или продолжить"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+  <button id="next" aria-label="Следующий трек"><svg viewBox="0 0 24 24"><path d="m5 5 14 7-14 7z"/></svg></button>
+</div>
+<div id="seek"><span id="now">0:00</span><input id="bar" type="range" min="0" value="0"><span id="total">0:00</span></div>
+<div id="panel">
+  <input id="cid" placeholder="Client ID из Spotify" size="34">
+  <button id="login">Войти в Spotify</button>
+  <span>H: панель</span>
+</div>
+<script>const STYLES = [];</script>
+<script src="styles/typing.js"></script>
+<script src="app.js"></script>
+<script src="bass.js"></script>
+</body>
+</html>
